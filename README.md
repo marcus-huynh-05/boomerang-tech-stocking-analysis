@@ -27,8 +27,6 @@ Apple Mid-range has **93% of the market availability of Apple Flagship at 49% lo
 
 ## 1. Business problem
 
-I framed the problem with the Business Analysis Core Concept Model (BACCM) before touching the data.
-
 | BACCM element | Boomerang Tech |
 |---|---|
 | **Need** | Decide which device segment to stock first, balancing availability, price and limited working capital |
